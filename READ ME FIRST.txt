@@ -1,0 +1,27 @@
+DESOL INT. OFFICE IN 3D
+=======================
+
+1) "Walk through the office.html"
+   Double-click it. It opens in Chrome, Edge or Firefox on a computer.
+   No installation and no internet needed.
+   This version has the real physics: chairs roll, doors are solid,
+   and you can pick up, throw and kick things.
+
+   W A S D  walk            Mouse  look around
+   Shift    run             E      open a door / pick something up
+   F        throw (hold it for more power)
+   G        put down        M      floor plan
+   N        sound on / off  Esc    free the mouse
+
+2) "Desol Int office.glb"
+   A standard 3D file for Blender, Unity, Unreal, Windows 3D Viewer
+   and other 3D programs. Sizes are in metres.
+   Every piece of furniture, door and lamp is its own named object.
+   Doors turn at their hinge.
+   - A .glb file cannot run physics by itself. The weight of the moving
+     things is saved with each object ("mass_kg") for your own project.
+   - It has no lights inside. Add your own lights in your 3D program.
+
+The sizes are estimates made from photos and videos, not measured.
+Free software inside: Three.js (MIT) and Rapier (Apache 2.0).
+See the "licenses" folder.
